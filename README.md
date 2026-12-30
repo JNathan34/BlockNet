@@ -123,4 +123,8 @@ Primary source: `docs/BlockNet_Business_Plan_2026.docx`, particularly **pages 3,
 
 Before connecting this UI to real hardware, build an authenticated local backend, verify API access to the chosen firmware or Pi-hole version, test router DNS requirements, secure device credentials and validate the actual telemetry. DNS filtering does **not** block every advert, substitute for antivirus or improve broadband throughput.
 
-**Asset rights:** The logo, reference images, product renders and business plan were supplied as BlockNet project materials. No third-party license is granted by this repository. Review project content and private information before making the repository public.
+**Asset rights:** The logo, reference images, product renders and business plan were supplied as BlockNet project materials. No third-party license is granted by this repository. Public repository access does not grant permission to reuse the project assets.
+
+## Licence
+
+No project-wide reuse licence is provided in this repository. Review separate asset terms before reusing material.
